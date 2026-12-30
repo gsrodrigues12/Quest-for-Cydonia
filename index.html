@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logbook de Quest for Cydonia</title>
+<meta name="description" content="Logbook da campanha Quest for Cydonia: resumos das sessões, sessão a sessão.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+/* Plan: night nautical chart. Deep teal-black ground, verdigris for routes and links, brass for numerals.
+   Layout: a vertical route line connects the sessions, newest first; each session opens as a reading page. */
+:root{
+  --bg:#0e1b22; --surface:#15262f; --line:#2a444f; --text:#e6e2d3; --muted:#a3b3b4;
+  --accent:#74c8b5; --brass:#e2b65f; --brass-dim:#8f7436;
+  --display:"IM Fell English","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --body:"Literata","Iowan Old Style",Georgia,serif;
+  color-scheme:dark;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:4px}
+button{font:inherit;color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+</style>
+</head>
+<body>
+<style>
+.hero{padding:56px 0 28px;border-bottom:1px solid var(--line);position:relative}
+.hero .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin:0 0 10px}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,8vw,68px);line-height:1.02;margin:0 0 14px;text-wrap:balance}
+.hero p.lead{margin:0;color:var(--muted);max-width:52ch}
+.compass{position:absolute;right:0;top:44px;width:84px;height:84px;opacity:.9}
+@media (max-width:560px){.compass{display:none}}
+</style>
+<header class="hero">
+  <div class="wrap" style="position:relative">
+    <p class="eyebrow">Logbook da Squad K</p>
+    <h1>Quest for Cydonia</h1>
+    <p class="lead">O que já aconteceu em Gaia, sessão a sessão, e o que a Squad já descobriu pelo caminho.</p>
+    <svg class="compass" viewBox="0 0 100 100" fill="none" stroke="#e2b65f" stroke-width="1.2" aria-hidden="true">
+      <circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="36" stroke-opacity=".5"/>
+      <path d="M50 8 L56 44 L92 50 L56 56 L50 92 L44 56 L8 50 L44 44 Z" fill="#e2b65f" fill-opacity=".14"/>
+      <path d="M50 8 L50 92 M8 50 L92 50" stroke-opacity=".5"/>
+    </svg>
+  </div>
+</header>
+
+<main id="main" class="wrap" tabindex="-1"></main>
+
+<style>
+footer{border-top:1px solid var(--line);margin-top:56px;padding:22px 0 40px;color:var(--muted);font-size:14px}
+</style>
+<footer><div class="wrap">Escrito pelo DM e atualizado depois de cada sessão. Só tem o que a Squad já descobriu.</div></footer>
+
+<style>
+/* index */
+.tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:24px 0 6px}
+.tools label{position:absolute;left:-9999px}
+.search{flex:1 1 260px;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:11px 14px;font:inherit;font-size:16px}
+.search::placeholder{color:#7f9396}
+.count{color:var(--muted);font-size:14px}
+.route{list-style:none;margin:10px 0 0;padding:0 0 0 0;position:relative}
+.route::before{content:"";position:absolute;left:21px;top:20px;bottom:20px;border-left:2px dotted var(--brass-dim)}
+.route li{position:relative;padding-left:64px;margin:0 0 14px}
+.node{position:absolute;left:0;top:14px;width:44px;height:44px;border-radius:50%;background:var(--bg);border:2px solid var(--brass);color:var(--brass);display:grid;place-items:center;font-family:var(--display);font-size:20px;line-height:1}
+.node.wide{font-size:14px}
+.card{display:block;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;cursor:pointer;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--accent);transform:translateX(2px)}
+.card h2{font-family:var(--display);font-weight:400;font-size:25px;line-height:1.15;margin:0 0 4px;text-wrap:balance}
+.card .meta{font-size:13px;color:var(--brass);letter-spacing:.06em;text-transform:uppercase;margin:0 0 6px}
+.card .teaser{margin:0;color:var(--muted);font-size:15px;line-height:1.5}
+.card .open{display:inline-block;margin-top:8px;color:var(--accent);font-size:14px}
+.pending .node{border-style:dashed;border-color:var(--brass-dim);color:var(--brass-dim)}
+.pending .card{border-style:dashed}
+mark{background:rgba(226,182,95,.28);color:var(--text);border-radius:3px;padding:0 2px}
+.empty{color:var(--muted);padding:30px 0}
+</style>
+<style>
+/* reading page */
+.back{display:inline-block;margin:26px 0 4px;background:none;border:0;color:var(--accent);cursor:pointer;padding:6px 0;font-size:15px}
+.sess-head{display:flex;gap:18px;align-items:flex-end;padding:6px 0 18px;border-bottom:1px solid var(--line)}
+.bignum{font-family:var(--display);font-size:clamp(64px,14vw,104px);line-height:.8;color:var(--brass);min-width:1ch}
+.bignum.wide{font-size:clamp(40px,9vw,64px);line-height:.95}
+.sess-head h1{font-family:var(--display);font-weight:400;font-size:clamp(28px,5.5vw,40px);line-height:1.1;margin:0;text-wrap:balance}
+.sess-head .date{margin:6px 0 0;color:var(--muted);font-style:italic;font-size:15px}
+.part{margin-top:30px}
+.part h2{font-family:var(--display);font-weight:400;font-size:24px;margin:0 0 10px;color:var(--accent);text-wrap:balance}
+.part ul{list-style:none;margin:0;padding:0}
+.part li{position:relative;padding-left:22px;margin:0 0 12px}
+.part li::before{content:"";position:absolute;left:3px;top:.7em;width:7px;height:7px;background:var(--brass);transform:rotate(45deg)}
+.part.decisions{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brass);border-radius:10px;padding:16px 18px 6px}
+.part.decisions h2{color:var(--brass)}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:40px;flex-wrap:wrap}
+.nav button{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px;cursor:pointer;text-align:left;max-width:48%}
+.nav button:hover{border-color:var(--accent)}
+.nav small{display:block;color:var(--muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.nav .next{margin-left:auto;text-align:right}
+@media (max-width:560px){.nav button{max-width:100%;width:100%}.route li{padding-left:56px}.node{width:38px;height:38px;font-size:17px}.route::before{left:18px}}
+</style>
+<script>
+(function(){
+  var S = [];
+  var main = document.getElementById('main');
+  var query = '';
+
+  function fold(s){
+    var o='';
+    for (var i=0;i<s.length;i++){
+      var c=s[i], b=c.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+      o += (b.length===1?b:c);
+    }
+    return o.toLowerCase();
+  }
+  function h(tag, attrs){
+    var e=document.createElement(tag);
+    if(attrs) for(var k in attrs){
+      if(k==='class') e.className=attrs[k];
+      else if(k==='text') e.textContent=attrs[k];
+      else if(k.slice(0,2)==='on') e.addEventListener(k.slice(2),attrs[k]);
+      else e.setAttribute(k,attrs[k]);
+    }
+    for (var i=2;i<arguments.length;i++){ var c=arguments[i]; if(c==null) continue; e.appendChild(typeof c==='string'?document.createTextNode(c):c); }
+    return e;
+  }
+  function marked(text, q){
+    var frag=document.createDocumentFragment();
+    if(!q){ frag.appendChild(document.createTextNode(text)); return frag; }
+    var f=fold(text), fq=fold(q), pos=0, i;
+    while((i=f.indexOf(fq,pos))>-1){
+      if(i>pos) frag.appendChild(document.createTextNode(text.slice(pos,i)));
+      frag.appendChild(h('mark',{text:text.slice(i,i+q.length)}));
+      pos=i+q.length;
+    }
+    if(pos<text.length) frag.appendChild(document.createTextNode(text.slice(pos)));
+    return frag;
+  }
+  var MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+  function longDate(iso){ var p=iso.split('-'); return (+p[2])+' de '+MES[+p[1]-1]+' de '+p[0]; }
+  function shortDate(iso){ var p=iso.split('-'); return (+p[2])+' '+MES[+p[1]-1].slice(0,3)+' '+p[0]; }
+  function dateLine(s){ if(s.dates) return s.dates.map(function(x){return 'Sessão '+x[0]+': '+longDate(x[1]);}).join(' · '); return s.date?longDate(s.date):''; }
+  function metaLine(s){ var base=s.pending?'Sessões '+s.num:'Sessão '+s.num; if(s.date) return base+' · '+shortDate(s.date); if(s.dates) return base+' · '+shortDate(s.dates[0][1])+' e '+shortDate(s.dates[1][1]); return base; }
+
+  function parseLog(txt){
+    var out=[], cur=null, part=null;
+    txt.split(/\r?\n/).forEach(function(raw){
+      var line=raw.trim(), m;
+      if((m=line.match(/^===\s*Sess(ão|ões)\s+(.+?)\s*·\s*(.+?)\s*(?:\|\s*(.+))?$/))){
+        var plural=m[1]==='ões', num=m[2].trim(), nums=num.split(/\s+e\s+/);
+        var ds=m[4]?m[4].split(',').map(function(x){return x.trim();}).filter(Boolean):[];
+        cur={ id:(plural?'sessoes-':'sessao-')+num.replace(/\s+e\s+/g,'-e-').replace(/\s+/g,'-'), num:num, name:m[3], pending:plural, parts:[] };
+        if(plural) cur.dates=ds.map(function(x,i){return [nums[i]||'',x];}); else if(ds[0]) cur.date=ds[0];
+        out.push(cur); part=null;
+      } else if(cur && line.slice(0,3)==='## '){
+        part={h:line.slice(3).trim(),items:[]}; cur.parts.push(part);
+      } else if(cur && line.slice(0,2)==='- '){
+        if(!part){ part={h:'',items:[]}; cur.parts.push(part); }
+        part.items.push(line.slice(2).trim());
+      }
+    });
+    return out.reverse();
+  }
+  function allText(s){ return s.parts.map(function(p){return p.h+' '+p.items.join(' ');}).join(' '); }
+  function teaser(s){
+    if(s.pending) return 'O DM vai escrever estas duas sessões à mão.';
+    var first=s.parts[0].items[0]||''; return first.length>170 ? first.slice(0,167).replace(/\s+\S*$/,'')+'…' : first;
+  }
+  function snippet(s,q){
+    var fq=fold(q);
+    for(var p=0;p<s.parts.length;p++) for(var i=0;i<s.parts[p].items.length;i++){
+      var t=s.parts[p].items[i], k=fold(t).indexOf(fq);
+      if(k>-1){ var a=Math.max(0,k-60), b=Math.min(t.length,k+q.length+90); return (a>0?'…':'')+t.slice(a,b)+(b<t.length?'…':''); }
+    }
+    return teaser(s);
+  }
+
+  function renderIndex(){
+    main.textContent='';
+    var input=h('input',{class:'search',id:'q',type:'search',placeholder:'Procurar nos resumos, por exemplo Elara, anel ou Björk',autocomplete:'off',value:query});
+    var count=h('span',{class:'count',id:'count','aria-live':'polite'});
+    main.appendChild(h('div',{class:'tools'}, h('label',{for:'q',text:'Procurar nos resumos'}), input, count));
+    var list=h('ol',{class:'route'});
+    main.appendChild(list);
+    function draw(){
+      list.textContent='';
+      var q=input.value.trim(); query=q; var fq=fold(q);
+      var shown=S.slice().reverse().filter(function(s){ return !q || fold(allText(s)+' '+s.name).indexOf(fq)>-1; });
+      count.textContent = q ? shown.length+' de '+S.length+' sessões' : S.length+' sessões';
+      if(!shown.length){ list.appendChild(h('li',{class:'empty',text:'Nenhuma sessão fala disso. Tenta outro nome.'})); list.style.setProperty('--x','0'); return; }
+      shown.forEach(function(s){
+        var wide=s.num.length>2;
+        var node=h('div',{class:'node'+(wide?' wide':''),'aria-hidden':'true',text:wide?s.num.replace(' e ','·'):s.num});
+        var card=h('button',{class:'card',type:'button',onclick:function(){ location.hash=s.id; }},
+          h('p',{class:'meta',text:metaLine(s)}),
+          h('h2',null, marked(s.name,q)),
+          h('p',{class:'teaser'}, marked(q?snippet(s,q):teaser(s),q)),
+          h('span',{class:'open',text:s.pending?'Ver nota':'Abrir resumo'})
+        );
+        list.appendChild(h('li',{class:s.pending?'pending':''},node,card));
+      });
+    }
+    input.addEventListener('input',draw);
+    draw();
+  }
+
+  function renderSession(i){
+    var s=S[i]; main.textContent='';
+    var wide=s.num.length>2;
+    main.appendChild(h('button',{class:'back',type:'button',onclick:function(){ location.hash=''; }},'← Todas as sessões'));
+    main.appendChild(h('div',{class:'sess-head'},
+      h('div',{class:'bignum'+(wide?' wide':''),'aria-hidden':'true',text:wide?s.num.replace(' e ','·'):s.num}),
+      h('div',null, h('h1',null,(s.pending?'Sessões ':'Sessão ')+s.num+' · '+s.name),
+        h('p',{class:'date',text:dateLine(s)}))
+    ));
+    s.parts.forEach(function(p){
+      var isDec=/^Decis/.test(p.h);
+      var sec=h('section',{class:'part'+(isDec?' decisions':'')});
+      if(p.h) sec.appendChild(h('h2',{text:p.h}));
+      var ul=h('ul'); p.items.forEach(function(t){ ul.appendChild(h('li',null,marked(t,query))); });
+      sec.appendChild(ul); main.appendChild(sec);
+    });
+    var nav=h('nav',{class:'nav','aria-label':'Sessões vizinhas'});
+    if(i>0){ var pv=S[i-1]; nav.appendChild(h('button',{type:'button',class:'prev',onclick:function(){ location.hash=pv.id; }},h('small',{text:'Anterior'}),(pv.pending?'Sessões ':'Sessão ')+pv.num+' · '+pv.name)); }
+    if(i<S.length-1){ var nx=S[i+1]; nav.appendChild(h('button',{type:'button',class:'next',onclick:function(){ location.hash=nx.id; }},h('small',{text:'Seguinte'}),(nx.pending?'Sessões ':'Sessão ')+nx.num+' · '+nx.name)); }
+    main.appendChild(nav);
+    document.title=(s.pending?'Sessões ':'Sessão ')+s.num+' · Logbook de Quest for Cydonia';
+  }
+
+  function route(){
+    var id=location.hash.replace(/^#/,'');
+    var i=S.findIndex(function(s){ return s.id===id; });
+    document.title='Logbook de Quest for Cydonia';
+    if(i>-1) renderSession(i); else renderIndex();
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',route);
+  document.addEventListener('keydown',function(e){
+    if(/input|textarea/i.test(e.target.tagName)) return;
+    var id=location.hash.replace(/^#/,''); var i=S.findIndex(function(s){return s.id===id;});
+    if(i<0) return;
+    if(e.key==='ArrowLeft' && i>0) location.hash=S[i-1].id;
+    if(e.key==='ArrowRight' && i<S.length-1) location.hash=S[i+1].id;
+  });
+  fetch('logbook.txt',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); })
+    .then(function(txt){ S=parseLog(txt); if(!S.length) throw new Error('vazio'); route(); })
+    .catch(function(){ main.textContent=''; main.appendChild(h('p',{class:'empty',text:'Não consegui carregar o logbook. Confirma que o ficheiro logbook.txt está na mesma pasta que o index.html e abre a página através do endereço do site, não diretamente do ficheiro.'})); });
+})();
+</script>
+</body>
+</html>

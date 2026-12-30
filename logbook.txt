@@ -1,0 +1,254 @@
+# Logbook de Quest for Cydonia
+# Cada sessão começa com uma linha === e a data (AAAA-MM-DD). Cada secção começa com ## e cada ponto com -.
+# Para uma sessão nova, cola um bloco novo no topo, por cima da sessão mais recente.
+
+=== Sessão 10 · Kirinela | 2026-12-13
+## Depois da emboscada
+- A sessão recomeça logo após o combate contra as estranhas criaturas que emboscaram os Marluins. A carroça ficou destruída. Ao inspecionarem o corpo de Olira Lai, o grupo descobre que ali só está um corpo feito de palha, como um espantalho.
+- Pelo caminho de onde vieram, há um rasto de sangue que desaparece para dentro da floresta.
+- Zeran, que segurava o braço da menina, começa a falar com ela. Chama-se Elara, é uma criança que vive na floresta e pede ajuda para curar um amigo, Tommy, que ficou ferido ao tentarem caçar javalis.
+- Quando lhe perguntam porque vive na floresta, Elara desabafa: está exilada de Kirinela, a sua terra natal, onde uma tirana chamada Roxana Thorn controla os adultos da vila.
+- A Squad simpatiza com a menina e divide-se em dois grupos: Marluin e Ahcor seguem o rasto de sangue de Olira Lai; Cara, Zeran, Diessa e Gael seguem Elara até à cave onde ela e Tommy vivem.
+## O rasto de sangue
+- Marluin e Ahcor percebem cedo que o rasto é apenas uma ilusão, mas seguem-no até entrarem na floresta. Como nada acontece, decidem fingir que vão descansar no meio da vegetação.
+- Poucos minutos depois, reparam que no topo das árvores estão duas das criaturas que os atacaram, cada uma com duas grandes pedras nas mãos, prontas a largá-las.
+- Ahcor trepa a uma árvore, invisível, e ataca um dos Moss Lurkers (o nome pelo qual são conhecidas aquelas criaturas). Instala-se o caos: Marluin é atingido pelos dois pedregulhos e fica inconsciente. Ahcor desce, estabiliza o amigo, mas é atingida por um violento ataque da criatura e também fica inconsciente.
+- Marluin recupera os sentidos, pega em Ahcor e foge a correr, em direção ao caminho que o resto da Squad seguiu.
+## A cave das crianças
+- Os restantes entram na Mossy Woods com Elara. A vegetação cresce tanto que os membros mais pequenos ficam só com a cabeça de fora, e Elara vai cortando o caminho com uma dagger.
+- Pelo caminho, Elara explica que naquela floresta vivem pequenas criaturas, os Mosslings, que tentaram “assaltar” o grupo por serem novos ali. Os Moss Lurkers e os Moss Golems são os protetores da floresta e atacam quem “ataca” os Mosslings.
+- Depois de uma boa caminhada, sempre atentos, chegam à entrada da cave, completamente camuflada, como se fosse uma parte banal do bosque.
+- Antes de abrir a entrada, o grupo deteta duas pessoas por perto, que se revelam a pedido de Elara: Gitwick (um halfling) e Nib (um gnome). Elara pede desculpa por ter ocultado esta informação e revela que são cinco as crianças que vivem na cave, todas exiladas de Kirinela.
+- Elara puxa um mecanismo escondido atrás de uma vasta folhagem: uma cobertura de folhas sobre largas placas de madeira vai-se enrolando à medida que uma liana é puxada, e revela a entrada.
+- O grupo entra, liderado por Elara e Nib, enquanto Gitwick, atento, segue na retaguarda com a sua Blowgun pronta a disparar.
+- A cave é pequena mas acolhedora, iluminada pelo brilho de um musgo mágico e por velas quase a acabar. Numa zona mais ampla, há camas dispostas como pequenos beliches, feitas com materiais da natureza, com mantas e roupas muito sujas.
+- Numa das camas está Tommy, uma criança humana, com a perna fora da manta, envolta num pedaço de tecido ensanguentado. Ao lado dele está Marigold, também humana, ligeiramente mais cuidada do que os outros, de cabelos dourados e encaracolados, a tomar conta dele. Surpreendida pelo grupo, desata a chorar e é confortada por Elara.
+- Diessa avança depressa e começa a curar Tommy com os seus poderes.
+- O resto do grupo conversa com as crianças e percebe que estão a ser atormentadas por algo que não sabem combater.
+## Roxana Thorn e Björn
+- Elara conta que Kirinela é controlada por Roxana Thorn e pelo seu namorado, Björn.
+- Roxana é filha de Hibiscus, o professor e cientista da vila, que foi feito refém da própria filha e está preso na prisão de Kirinela. Roxana usa um poder que as crianças não compreendem, que deixa todos os adultos sob um efeito mágico e apaixonados por ela.
+- As crianças pedem ajuda aos Marluins para reconquistar Kirinela, começando por resgatar Hibiscus, que saberá como parar a própria filha.
+- Entretanto, Marluin, que traz nos braços uma Ahcor enfraquecida mas estabilizada, encontra Gael e Elara na floresta, que tinham saído à procura dos dois. Voltam todos juntos para a cave.
+## A noite
+- Depois de algumas conversas, de uma troca de interações entre Marluin e Gitwick (que baixa a sua guarda) e de um pequeno banho, o grupo descansa em segurança dentro da cave.
+- Durante o descanso, Cara Zaine sente uma presença associada ao que carrega na testa: duas almas a uma distância relativamente próxima, com a mesma energia quente e reconfortante que sente desde que pôs o objeto na cabeça.
+- Sem se aperceberem, já é de manhã. Elara abre ligeiramente a porta da cave e começa a acordar quem ainda descansava.
+## O plano de resgate
+- Elara mostra um mapa desenhado pelas crianças de Kirinela e explica a rotina diária dos habitantes, incluindo Roxana e Björn.
+- Para resgatar Hibiscus, é preciso criar uma distração numa das entradas da cidade, para ocupar Björn, enquanto o resto do grupo segue por um caminho subterrâneo até um armazém do ferreiro da cidade (o pai de Tommy). Dali têm de ir a pé, em stealth, até à Igreja Comunitária, em cujas caves fica a prisão.
+- O grupo divide-se: Gael e Ahcor, montados um em cima do outro, assumem uma persona (“Gahcor”) para distrair Björn nos portões principais, com Elara, fingindo que a capturaram; Cara Zaine, Zeran, Marluin e Diessa seguem Gitwick e Marigold pela passagem subterrânea; Nib e Tommy ficam no esconderijo da floresta.
+## Kirinela
+- Gahcor e Elara esperam perto da entrada da vila o tempo necessário para o grupo de resgate se posicionar.
+- O grupo de resgate entra num túnel que percorre parte da vila e termina em umas escadas de ferro, ligadas a um alçapão do armazém. Tommy tinha comentado que o pai nunca descobriu o alçapão, mas avisou que têm de ter cuidado à saída, porque ele pode aparecer a qualquer momento.
+- Saem todos com sucesso e avistam, por uma janela, um Elf Drow com uma lyre apoiada no braço direito, que toca alegremente pela vila. As pessoas, todas adultas, parecem felizes, animadas e extremamente encantadas com ele. Marigold e Gitwick comentam: “Aquele é o Björn.”
+- Marluin, com o seu familiar a explorar a cidade, vê um grupo de crianças a seguir uma figura bonita, com livros nos braços, em direção à escola. Pela descrição das crianças, deve ser Roxana.
+- Nos portões, Gahcor e Elara são interpelados por um guarda. Pouco depois, e com direito a um discurso sassy de Ahcor, Björn junta-se a eles e apresenta-se como chefe da cidade.
+- Björn começa a incomodar-se com a atitude de Gahcor e ameaça Elara, torturando-a sempre que Gahcor não lhe obedece, mostrando uma natureza fria.
+- Aproveitando a distração, o grupo de resgate avança sem ser detetado até à Igreja. Um grupo de velhinhas sentadas lá dentro vê-os, mas não lhes dá grande atenção.
+- Descem ao piso da prisão: apenas um comprido corredor que termina num grande portão de madeira.
+## A prisão
+- O portão está protegido por magia. Ao lado, há um órgão com os tubos pousados sobre as teclas e o respetivo fole, e uma placa pregada na parede com uma música.
+- O grupo demora a conseguir tocar o órgão e acaba por chamar a atenção das pessoas que estavam no piso principal da Igreja, o que cria burburinho entre elas.
+- Quando decifram a música, as portas abrem-se e deparam-se com uma cela extremamente limpa e cuidada. À esquerda, uma cama encostada à parede, com uma pequena mesa de cabeceira e uma fotografia em cima. À direita, uma sanita e uma pequena zona de banho. Em frente, uma larga mesa carregada de papéis e uma cadeira, onde está sentada uma figura curvada, de cabelos grisalhos, a escrever.
+- Uma voz masculina dirige-se ao grupo: “Tão cedo, e hoje custou a abrir.” Dá um riso. “É o que dá fazeres as pobres crianças tocarem o fole.”
+- Será esta a figura que procuram resgatar? Fim da sessão.
+## Decisões e consequências
+- A Squad decide ajudar as crianças exiladas de Kirinela e resgatar Hibiscus, o único que saberá como parar Roxana Thorn.
+- A carroça está destruída e o corpo de Olira Lai era afinal feito de palha: o paradeiro dela fica por esclarecer.
+- Marluin e Ahcor foram feridos pelos Moss Lurkers, que protegem os Mosslings da Mossy Woods.
+- Roxana Thorn e Björn controlam os adultos de Kirinela, que estão sob um efeito mágico e apaixonados por Roxana.
+- Cara sentiu duas almas por perto, com a mesma energia do que carrega na testa.
+
+=== Sessão 9 · A caminho de Kirinela | 2026-11-22
+## Despedidas em Equalus
+- Após um confronto com Romulus III P'Cydonia, tio de Marluin, este entrega-lhe um convite para ele e o grupo assistirem à sua coroação como chefe da família e representante das Foul Shores. Retira-se com os filhos, Roku e Nyxara.
+- Bolin acompanha a Squad até aos cavalos e despede-se emocionado, dizendo que nunca tinha vivido dias tão intensos e divertidos.
+- A Squad conhece melhor Diessa, uma Dwarf Cleric, a mais recente adição aos Marluins, que ajudará sobretudo com a cura. É extremamente religiosa, reza alto ao seu deus, Moradin, e não acredita que a morte seja solução para a maldade das pessoas.
+- Partem para Anora e terão de atravessar várias zonas. A maior é a vila de Kirinela, a sete dias de distância.
+## Dias 1 a 3
+- Noite 1: Diessa monta uma enorme tenda que protege todo o grupo e acende uma fogueira com a ajuda de Ahcor. Faz uns doces típicos dos Dwarfs, os «Juzüm», que aquece ao lume e distribui por todos. O fanatismo dela por Moradin é ainda mais intenso do que parecia.
+- Noite 2: durante a meditação, Cara Zaine é projetada de novo para o plano que já visitara. A mesma figura que a abraçara da última vez brinca com ela: esperava que tivesse usado mais o seu poder e diz que ela é a pessoa mais contida com quem já trabalhou. Oferece-lhe ainda mais poder, que Cara recusa, e envia-a de volta. O corpo de Cara fica envolto em chamas intensas, o que acorda alguns membros do grupo.
+- Dia 3: encontram Oswin, um merchant de artefactos exóticos e raros que regressa de Anora, onde vendeu os mais valiosos. Oferece a Gael uma quantia exorbitante pelo signet da família L'Orona. A irmã, Olira Lai, que viaja na carruagem muito adornada e tapada, manda-o parar e seguir caminho. Oswin queixa-se de azar: nem em Kirinela conseguiu as relíquias mais bonitas que lá viu.
+- A Squad investiga a carroça: Ahcor, invisível, e Marluin, com o seu Imp. Encontram Olira Lai a ler "The Fashion in Anora" e vários sacos pretos que supostamente levam Gold Pieces, mas só alguns têm ouro, cerca de 120 GP no total. Oswin nega as acusações, é atacado e foge pela floresta atrás dos cavalos, que Ahcor tinha libertado. Olira Lai fica refém e o grupo toma a carroça.
+- Diessa lança Zone of Truth, mas parece estar "fora de si" e não consegue fazer perguntas. O grupo pergunta diretamente e Olira Lai admite que: são merchants de artefactos valiosos e antigos, mas enganam muitas vezes com falsas relíquias; foram contratados pela família P'Cydonia, mais especificamente por Romulus III, para recolher joias raras de famílias antigas; em Anora há um mercado negro escondido, onde obtiveram informações sobre artefactos para comprar ou roubar; os líderes desse mercado são os "Dark Wizards". Diessa fica exausta e o grupo pára para descansar.
+## Dias 4 a 6
+- Dia 4: Ahcor vê um pirilampo cujo rasto brilhante parece indicar-lhe um caminho e segue-o pela floresta que ladeia a Mossy Road, até uma shrine numa clareira. Lança um Fire Bolt ao ar para chamar os outros. Uma parte do grupo guarda a carroça e Olira; os restantes resolvem depressa o puzzle élfico da shrine. Esta transforma-se numa espécie de ninho, a floresta à volta muda por magia e surge um ovo misterioso, que Zeran guarda.
+- De volta à carroça, voltam a interrogar Olira com ajuda de Diessa: o ovo pertence a uma criatura Fae, há mercados dispostos a pagar muito por ovos assim, e o valor sobe com o número de "cores mágicas" incorporadas.
+- Dia 5: decorre de forma normal e algo aborrecida. Olira mostra sinais de desidratação e maus-tratos, e o grupo corrige. Aproximam-se da Mossy Forest, o ponto de referência para a entrada de Kirinela.
+- Dia 6: Cara conduz os cavalos da carroça; Gael, Marluin e Ahcor vão lá dentro com Olira; Zeran e Diessa seguem a cavalo. Mosslings, pequenas criaturas redondas de musgo com braços e pernas de paus, tentam roubar os pertences, incluindo o ovo, que estava num saco preso a um cavalo. Zeran, Diessa e Cara esmagam-nos. O ovo passa para a Bag of Holding de Marluin.
+- Enormes pedras voam contra Zeran e Diessa e contra Cara e a carroça. Zeran usa os seus poderes telepáticos para as fazer colidir: uma destrói-se e a outra estilhaça-se em parte. Os blocos caem na carroça, destroem-na e ferem membros do grupo, incluindo Olira Lai, atingida nas pernas.
+- Surgem criaturas estranhas no topo das árvores e um Golem no caminho. Combate intenso; algumas árvores ardem, mas o grupo vence.
+- Durante o combate, uma menina humana, de roupas sujas e rasgadas, ataca uma das criaturas com uma fisga e é arranhada, ficando inconsciente. Diessa cura-a, deixando-lhe uma ligeira cicatriz no rosto. Acorda nos braços de Zeran, assustada, a pedir que não lhe façam mal: só precisa da ajuda deles. Fim da sessão.
+## Decisões e consequências
+- A Squad perde a carroça e ganha um ovo Fae, que fica na Bag of Holding de Marluin.
+- Olira Lai continua com o grupo, ferida, depois de revelar o papel de Romulus III e dos Dark Wizards.
+- O convite para a coroação de Romulus III fica em aberto.
+
+=== Sessão 8 · Equalus: a reunião e o convite | 2026-10-24
+## Depois das Dwarven Mines
+- Em Equalus, a Squad acabou por ajudar os cidadãos a resolver um problema que os assombrava há meses. Com muita luta e perdas, matou um Spectator que emergiu do banjo de Pip, levado por uma criatura que Zeran identificou como Mindflayer, nome de que se lembrou de um livro dos seus estudos.
+- À saída das Dwarven Mines, a Raínha esperava-os ansiosa, depois do seu long rest. Thoradin Fireforge, líder da Order of the Tree, uma das ordens que veneram Moradin, também lá estava. Tem um staff ligado à energia de quem o rodeia e foi indicando à Raínha que o grupo ainda estava vivo.
+- Escoltados até ao Castelo de Equalus, com Thoradin e membros da sua ordem (e o Floating Disk de Ahcor), descansam e recuperam. Percebem que os cidadãos estão preocupados com o desaparecimento de amigos e familiares.
+## A reunião
+- Na sala de reuniões da Raínha estão Torgga Rumnaheim, a raínha; Ilde e Oskar Ungart (Order of the Shield); Bistra e Dain Ironfist (Order of the Hammer); e Thoradin Fireforge (Order of the Tree). Os guardas esperam lá fora. Sobre a mesa, um enorme mapa com zonas marcadas a vermelho.
+- Chega Kassius Lay, com dois cavaleiros dos Knights de Cydonia que ficam à porta. Ao ver Cara e ao dar pela falta de Pip, a sua expressão muda: pergunta onde está Pip e diz que falará com os Marluins no fim da reunião.
+- A Squad, ainda abalada com a perda de Pip, diz que só quer recuperá-lo. Torgga conta que há muita gente a desaparecer em várias zonas do continente, e todos são prioritários. As zonas marcadas, com as maiores perdas por um método de rapto semelhante ao das minas, são Allendil, Brinda e terras junto a Astra e Anora.
+- Bistra diz que a Eclipse pode estar envolvida, porque alguns membros foram vistos com as filhas do Rei Goodberry perto de Equalus.
+- Kassius conta que a Squad D, destacada originalmente para Equalus, foi encontrada morta em ruínas fora da estrada principal entre Equalus e Brinda. Com os ataques a intensificarem-se, é preciso procurar informação nas zonas afetadas, como as Woodlands, e destaca a Squad K para isso.
+- As ordens prometem uma cerimónia fúnebre pelos Dwarfs mortos nas minas e celebrar a vida dos desaparecidos, prometendo trazê-los de volta.
+- Em privado, Kassius mostra-se abalado: fará tudo para trazer "o nosso rapaz" de volta e pede à Squad que se foque na missão principal, travar os ataques em Woodgleam. Para saber dos desaparecidos, sugere começar por Anora, a maior cidade que faz fronteira com o reino das Woodlands.
+- Ao ver o circlet na cabeça de Cara, Kassius pede-lhe que o esconda (manto ou turbante) porque tem um poder que ela não conseguirá controlar. Escreve num papel o nome Varys Whitebloom, em Anora, que a pode ajudar a identificá-lo.
+## Jantar e jogos
+- Torgga convida o grupo para jantar nas cozinhas do castelo, entre o povo, onde está também Bolin, cuja mãe é cozinheira da casa real. Num drinking game, atiram facas a uma maçã na cabeça da Raínha e todos acertam.
+- Na adega, por um caminho secreto, novo jogo, com o signet da família L'Orona, que Marluin pôs em jogo, como prémio. Torgga mete uma gota de laxante medicinal num copo de ale e roda a mesa; quem beber o copo "minado" fica fora. Gael ganha e passa a ser o dono do signet, que lhe deita logo uma lágrima, ficando ele attuned a ele.
+- Torgga despede-se, agradecida por a terem feito sentir como já não se sentia há muito.
+## A noite
+- Alguns descansam na casa temporária. Ahcor, Marluin e Zeran vão passear. Com alguma magia, Marluin e Zeran convencem um guarda dos portões a levá-los às "meninas" da zona, que afinal são cabras. Saem, mas passam por uma casa que lhes pareceu suspeita e descobrem lá um alçapão. Ao abri-lo, um homem de capuz preto aponta uma musket a Marluin. Os dois saem e Marluin destrói grande parte do local com Eldritch Blasts.
+## A despedida
+- De manhã, deixam a casa onde estiveram três dias. Na Great Oak, no centro da cidade, Bolin celebra-os e apresenta Diessa, requisitada à Raínha para acompanhar o grupo em substituição de Pip. Mostra logo os seus poderes curativos a Cara.
+- Marluin avista o tio, Romulus III, com os filhos Roku e Nyxara. Depois de provocações de ambos os lados, Romulus entrega-lhe um convite: daqui a dois meses celebra-se a sua subida a chefe de família, Rei e principal representante das Foul Shores. Toda a cidade e as terras de Goodgrounds foram convidadas, incluindo a Squad. Depois do evento, que se juntem ao banquete para Marluin rever a família, sobretudo o pai, que anseia o seu regresso. Fim da sessão.
+## Decisões e consequências
+- O signet da família L'Orona passa de Marluin para Gael.
+- Diessa junta-se à Squad K em lugar de Pip.
+- A missão passa por Anora, para procurar os desaparecidos antes de seguir para as Woodlands.
+
+=== Sessões 6 e 7 · A escrever à mão | 2026-08-22, 2026-09-19
+- O DM está a escrever estas duas sessões à mão, porque foram resumidas num quiz. Pelos resumos seguintes sabe-se que, nelas, a Squad chegou a Equalus e às Dwarven Mines, onde Pip foi levado por um Mindflayer, e que Cara Zaine já tinha visitado antes o plano onde uma figura lhe oferece poder.
+
+=== Sessão 5 · Twin Peaks e a Wild Grove | 2026-08-01
+## Depois de Björk
+- Recomeça nas Twin Peaks, depois da batalha com Björk, uma Drow Elf. Cara Zaine, que lhe deu o golpe final, revista o corpo e encontra vários bens, incluindo um colar misterioso.
+- Marluin usa Identify, sem grande sucesso: só conclui que há ali uma magia potente. Ahcor tenta destruir o colar com um Fire Bolt, que é totalmente absorvido. Marluin sente uma vasta energia, tentadora, que o tenta forçar a pôr o colar ao pescoço; resiste e devolve-o a Cara, que o guarda nos mantimentos.
+- Helga Bronzepass chora a morte de Binkey ao lado de N'Adia. A Squad examina o corpo para confirmar que está morto: as marcas letais indicam algum veneno, mas o corpo está intacto, com apenas dois buracos simétricos no peito.
+- Atom Aniram e outros membros da Eclipse choram o companheiro e questionam-se sobre a identidade do homem que os atacou e sobre a ausência de Zerkov e do seu cão, que deviam estar a patrulhar a zona.
+- N'Adia pede de novo que a Squad os acompanhe até Equalus, onde há um portal para o quartel-general da Eclipse, e promete pagamento em Gold Pieces a cada membro. Zerkov era o único experiente num dos caminhos de saída, e sem ele são precisas mais pessoas para a travessia, ainda por cima com três crianças reféns.
+- Os Marluins dividem-se: seguir o caminho original, rumo a Anora, mas arriscando-se pelas caves assinaladas com uma caveira no mapa de Pip, ou juntar-se à Eclipse rumo a Equalus. Aceitam acompanhar a Eclipse pelo caminho mais rápido, pela Wild Grove.
+## Os trials da Wild Grove
+- A entrada da Wild Grove é muito escondida, a meio de uma das encostas, e só algumas pessoas a encontram. N'Adia e alguns membros já a conheciam, mas não sabem navegar dentro da floresta.
+- À medida que entram, o grupo vai desaparecendo aos pares, no meio de uma neblina mágica que cresce entre as árvores.
+- Ahcor e Swoona (a mais rebelde e sassy das trigémeas) enfrentam três pixies numa clareira, num jogo de escolher portas: porta certa, passam; porta errada, sofrem a consequência. Swoona é eliminada ao escolher mal uma das últimas portas, e Ahcor recusa-se a escolher a porta final, ficando também excluída.
+- Cara Zaine e Sweena (a mais carente e doce das trigémeas) enfrentam uma pixie com ar sábio que lhes faz adivinhas, enquanto duas outras celebram cada resposta certa. Ganham um par de botas e uma chave de fern, que abre a última porta.
+- Zeran e Marluin vencem, com muito esforço, um jogo de memória e cooperação em que têm de repetir o que uma pixie em êxtase diz, por uma ordem específica. Ganham uma fabulosa bag e uma chave de fern. Marluin ainda seduz uma pixie a entrar na bag e leva-a consigo.
+- Gael e Swaana (a mais "normal", mas destemida, das trigémeas) enfrentam um espaço com um lago de águas tóxicas, esquilos raivosos, spores adormecidos mas letais e uma firefly veloz. Superam-no com capacidades físicas e mágicas e ganham cinco frascos de Pixie Dust e a firefly, que se transforma numa chave de fern. Swaana usa um frasco e fica a voar no ar; Gael segue pela porta sem a esperar.
+## A Mother Tree
+- Todos se reencontram numa clareira maior, com entradas que parecem casas, lojas e locais de convívio, habitados por pixies, sprites, dryads, muitos insetos e pequenos animais. Quase ao centro, uma árvore gigante, com muitos ramos, onde estão pendurados, em jaulas de lianas, os que falharam nos trials: Ahcor, N'Adia, Helga e outros membros.
+- Cara, Sweena, Marluin, Zeran, Gael, Pip e Atom são recebidos por Mother Tree, um avatar da árvore, que os trata como filhos e os convida a descansar em pequenos quartos nas árvores. Todos os que falharam serão enviados, nas jaulas, para um piso inferior, onde se tornarão criaturas da Natureza, como as que ali se cruzaram.
+- A Squad tenta várias formas de libertar Ahcor e os outros, sem êxito, até que a pixie que Marluin recolheu abre a jaula de Ahcor e Swoona. Enfurecida, Mother Tree mata a pixie e faz o chão verdejante recolher, e todos caem no piso inferior.
+- Lá em baixo, numa clareira igualmente grande, com a enorme raiz da Mother Tree em destaque, surge o seu Green Conclave: um Green Knight, umas pixies, uma Dryad e um Sprite invisível. O grupo vence, sem a ajuda de Swoona, Sweena e Atom, que, quase no início, revelou estar transtornado com alguma coisa.
+- Lianas puxam todos de volta ao piso superior, onde os prisioneiros são libertados e ameaçados pela árvore a nunca mais se aproximarem: os trials seriam ainda mais difíceis. Pixies acompanham-nos, de forma algo forçada, até à outra ponta da floresta, no topo de uma montanha, com um pequeno caminho até ao chão.
+- Cansados e sem grandes recursos de combate, montam as tendas ali para passar a noite.
+## Decisões e consequências
+- A Squad K junta-se à Eclipse a caminho de Equalus, em vez de seguir para Anora.
+- Cara fica com o estranho colar de Björk, que ninguém consegue identificar e que tentou dominar Marluin.
+- Marluin ganha uma bag (a Bag of Holding das sessões seguintes) e uma pixie dentro dela, que morre às mãos de Mother Tree.
+
+=== Sessão 4 · A Eclipse | 2026-06-04
+## Entre as montanhas e o portal
+- Recomeça do outro lado da ponte que o grupo atravessou e queimou. Estão entre duas grandes montanhas, num longo caminho de terra, de noite. Há estacas com avisos de "KEEP OUT; PERIGO À FRENTE; VOLTAR PARA TRÁS!".
+- Um Mastiff preto, simpático, com um lenço vermelho com girassóis ao pescoço, cumprimenta-os; Pip e Ahcor fazem-lhe festas.
+- Marluin é agarrado por um homem que lhe tapa a boca e lhe prende o pescoço, e diz, em voz baixa e terna: não estão ali para lhes fazer mal, o portal fecha-se em segundos, que entrem. Entra com Marluin refém pelo portal, um feitiço que os spellcasters reconhecem como Dimension Door. O grupo hesita, mas acaba por entrar, um a um, deixando para trás os três cavalos.
+## O quartel da Eclipse
+- Chegam a um grande hall de pedra cinzenta, iluminado só por velas, com uma mesa cheia de planos, portões que parecem uma mistura de esgotos e prisão, escadas até um segundo patamar com duas escadas em caracol, e um banner com um sol, uma lua e girassóis.
+- O homem é Zerkov, um Drow Elf bonito, de cloak preto e cabelo cinzento comprido. Pede-lhes que esperem pela representante dele.
+- N'Adia, uma Goliath grande e bonita, de pele escura, cabelo castanho e armadura dourada, desce com Helga Bronzepass, uma Dwarf ruiva, de cara enrugada e sotaque forte, a sua fiel conselheira. Emana uma aura protetora, tranquila e confiante.
+- N'Adia explica que os levou ali porque precisa da sua força. Surpreende-se por terem escapado ilesos à armadilha de Björk, uma Drow Elf Warlock que capturava, torturava e matava quem passava por aquela zona.
+- Quer que se aliem à organização a que pertence, a Eclipse, criada para combater a corrupção no mundo e proteger o povo, algo que, diz, os Knights of Cydonia não fazem: servem para enviar aventureiros corajosos para a morte, em missões que mais ninguém quer. O grupo conclui que N'Adia é da família Stonebreaker e irmã de Kaelyra, que, diz ela, não devia estar naquela posição.
+- Força o grupo a dizer-lhe a sua missão e, ao ouvi-la, conclui que os Marluins foram enviados para uma missão suicida. Pede-lhes que descansem e na manhã seguinte decidam: partir na "jornada suicida" ou aliar-se à Eclipse.
+## A noite e as três meninas
+- O grupo fica num quarto grande, com 12 camas. Marluin tenta a sua sorte com Zerkov e passa a noite com ele.
+- À noite, ouvem-se choros e gritos de crianças. Alguns membros descobrem três meninas humanas, de cerca de 14 anos, presas numa cela do hall. A mais feisty promete dinheiro e proteção dos pais e admite que são filhas dos Reis de Goodgrounds; outra só chora; a terceira está mais calma, mas triste. O grupo hesita e acaba por deixá-las lá.
+## A manhã e a ameaça de Björk
+- De manhã, os oito membros da Eclipse estão no hall com as três meninas, presas com cordas. Pip, que não acordou de noite, questiona e condena a situação. N'Adia explica que são filhas dos Reis de Goodgrounds, enviadas numa missão "fácil" de transportar açúcar de Terrafel para Astra, açúcar que falta em quase todo o continente.
+- Atom Aniram, da Eclipse, reconhece Ahcor como amiga de infância. Ela quase não lhe presta atenção e tenta desviar as atenções provocando as meninas, gritando "docinho" várias vezes.
+- N'Adia diz que as meninas são, por agora, moeda de troca: foram resgatadas a meio da jornada, quando caminhavam lentamente para a morte, e a Eclipse quer devolvê-las ao reino em troca de mais informação sobre o poder que as famílias reais estão a usar. Garante que não lhes quer fazer mal.
+- Ainda desconfiados, os Marluins saem (o local só se alcança por portal) e voltam ao vale. N'Adia caminha ao lado deles e tenta convencê-los a ir até Equalus, onde um portal leva ao quartel-general da Eclipse, para estarem mais seguros e apoiarem uma causa que valha a pena.
+- Ouvem gritos e vêem Björk, a voar, com um pequeno exército de zombies, a atacar à retaguarda. Outro ataque acontece ao grupo que ia à frente. N'Adia ordena que aguentem a frente e promete "apagar a luz" a Björk.
+- O combate é longo e caótico, com vários membros inanimados várias vezes. Os Marluins e N'Adia vencem. Björk, que tentou fugir várias vezes, morre às mãos de Cara Zaine, com os seus Witchbolts.
+- Helga corre, em prantos, para a Squad: Binkey, um gnomo que conjurava portais, foi a única vítima mortal e não conseguiram apanhar o "ser supremo" que os atacou.
+- Num campo cheio de cérebros desfeitos, Cara revista o corpo de Björk e encontra alguns bens, incluindo um estranho colar. Fim da sessão.
+## Decisões e consequências
+- Björk morre.
+- A Squad K fica a conhecer a Eclipse e a posição de N'Adia sobre os Knights, mas ainda não decide se se alia.
+- A Eclipse tem as três filhas dos Reis de Goodgrounds como moeda de troca.
+- Binkey, o gnomo que conjurava portais, morre às mãos de um "ser supremo" que escapa.
+
+=== Sessão 3 · De Brinda à estalagem da ponte | 2026-05-16
+## Brinda, depois dos Grimlocks
+- Bertha Gemina, a "Old Hag" (alcunha dada pelos locais), manda a rapariga e o lobo fazer scout à povoação para garantir que não há mais Grimlocks, e repete que "nenhum de nós está preparado para o que se está a aproximar".
+- Bertha diz que Marluin pode pertencer a uma famosa e nobre família de Cydonia, que ela anda a investigar. Marluin nega.
+- Propõe usar os seus poderes para deixar a Squad totalmente revigorada em troca do Signet da família L'Orona. Na mão dela brilha um anel parecido com um signet, que vinha numa das Crawling Hands.
+- Confessa que ela e os netos têm uma missão dos Knights of Cydonia: investigar os desaparecimentos de famílias nobres e reais por todo o continente, incluindo os L'Orona.
+- Gael é honesto na resposta, mas Marluin nega a verdade sobre a morte dos L'Orona às mãos da Squad, o que deixa Bertha com dúvidas.
+- Bertha sai sem o signet, mas usa o seu poder regenerativo em Pip, que observava da entrada da Apple'Inn.
+- O grupo divide-se: Zeran segue Bertha para lhe fazer perguntas; Gael e Marluin sobem para convencer Pip a continuar e encontram-no já a fazer as malas; Cara e Ahcor esperam à entrada. Pip despede-se dos pais, numa cozinha de novo intacta.
+- Bertha volta a pedir o signet a Zeran. Acabam por concluir que ficará melhor nas mãos da Squad. Despedem-se de Bertha e dos netos, Scarlet e Tyson, que seguem para Cloveland (a norte). A Squad segue para Anora (a este), a próxima grande cidade, que faz fronteira com o reino seguinte, a cerca de 12 dias.
+## A estrada
+- Viajam a cavalo, nos cavalos Pipa, Zeran o Cavalo e Trouble. Viajantes em sentido contrário dizem que a próxima estalagem fica a cinco dias: um druida e a família acolhem quem queira atravessar a grande ponte entre dois penhascos.
+- Mikail (também escrito Mikael), um humano extremamente bem parecido e convencido, que quase despreza os homens do grupo, aborda a Squad quando se preparava para descansar e recomenda a estalagem do druida para fazer stock-up antes de Anora. Despede-se de forma abrupta.
+- Acampam junto de uma Squad liderada por um Dragonborn. Notam fenómenos estranhos: chuva sem chover, trovoada sem trovões, vento sem vento. À noite, todos têm pesadelos: uma ponte a arder, pessoas mortas e ensanguentadas, figuras de traças. A Squad do Dragonborn acorda com os mesmos pesadelos e levanta acampamento.
+- A Squad K avança por uma neblina densa. Ouve uma voz etérea e provocadora e gritos, e segue um rasto de sangue até Laura, que diz ser filha do druida da estalagem, caída no chão a chorar. Ahcor cria um flying disk para a transportar.
+## A estalagem
+- Ao anoitecer, os fenómenos terminam. Entram pelas janelas traseiras e encontram sinais de destruição e violência. O druida e uma mulher estão parados lado a lado, sem expressão nem reação.
+- Laura abraça-os como pais e revela, entre risos, os seus disfarces, incluindo o de Mikael, e a verdadeira forma: uma elfa bonita com traços de traça. Ordena ao druida e à mulher que ataquem e ponham os derrotados junto dos "outros". Admite que esta foi a equipa que melhor resistiu aos desafios que lhe pôs, mas não a suficiente para evitar aquele local, e sai à procura de mais vítimas.
+- A Squad vence, numa luta caótica, os corpos do druida e da esposa, possuídos por criaturas em forma de cérebro.
+- Num alçapão, encontram muitas pessoas presas e "zombificadas", despidas de tudo. Ahcor, desta vez com o apoio do grupo, queima a casa e tudo o que lá estava. A elfa grita-lhes ao ouvido que os vai apanhar e que devia ter sido ela a matá-los.
+## A ponte
+- Com o incentivo de Pip, tentam reconstruir a ponte, sem perceber que a destruição era uma ilusão e que a ponte estava intacta. Atravessam. Marluin, Ahcor e Cara queimam-na com os seus poderes e ela destrói-se.
+- Do outro lado, ouvem um cão a ladrar, que se aproxima de forma amigável. Fim da sessão.
+## Decisões e consequências
+- A Squad K fica com o Signet; Bertha parte desconfiada de Marluin.
+- Pip regressa ao grupo.
+- A ponte entre os dois penhascos fica destruída. A elfa-traça está viva e com rancor.
+
+=== Sessão 2 · Brinda e os Grimlocks | 2026-04-18
+## No prado e a caminho de Brinda
+- Recomeça no prado onde a Squad lutou contra Lupin L'Orona, os seus últimos familiares e alguns guardas. Nos spoils, além de ouro e outros objetos, Marluin fica com o Signet da família: um anel com uma lágrima gravada. A sua propriedade mágica é descoberta mais tarde, com a ajuda de Kassius Lay.
+- Enquanto planeiam o passo seguinte, todos ouvem uma voz espectral que sussurra uma mensagem vaga, mas confortante, sobre o próximo destino. Decidem avançar sem descansar.
+- A meio do caminho, encontram Brito, um velho dwarf, que lhes oferece boleia em três cavalos. Há um mistério em torno de Pip e da sua relação com Brito. Galopam até Brinda.
+## Brinda e o Apple'Inn
+- Brinda é um pequeno local de paragem para aventureiros descansarem, comerem, beberem, comprarem e venderem, antes de seguirem por um dos vários caminhos que dali partem. Deixam os cavalos num grande estaleiro à entrada.
+- O grupo divide-se. Pip pressiona para ficar a descansar junto dos cavalos em vez de ir à Inn. Cara e Ahcor ficam com ele; Zeran, Gael e Marluin vão ao Apple'Inn, no centro de Brinda.
+- Ahcor lança um Fire Bolt que incendeia a cama de palha de Pip. Triste e chateado, Pip abandona o estábulo e desaparece em Brinda. Cara sai à procura dele e descobre o weaponsmith Hook Mook, cujo dono é Mook Hook, um dwarf carrancudo e carinhoso com as mulheres, onde faz trocas valiosas de armas por ouro. Ahcor, sozinha no estábulo, segue para onde foi a outra metade do grupo.
+- O Apple'Inn é animado e cheio de decorações alusivas a maçãs, com clientes de várias raças e classes e animais, entre eles um lobo. No centro há um grande balcão circular, onde uma pequena dwarf serve todos os clientes. Marluin e Gael sentam-se num pequeno "date" e ouvem a conversa de duas mulheres (uma mais nova, outra mais velha) na mesa atrás, onde estava o lobo.
+- Zeran, depois de várias tentativas, obtém de Graça Appleblossom (mãe de Pip e co-dona do Inn) a informação de que Kassius Lay está numa sala privada à espera da Squad.
+- Ahcor chega, depois de falhar a entrada no balcão central e uma conversa com Lino Appleblossom (cozinheiro, pai de Pip e co-dono) sobre a relação deles com Pip. Cara também encontra o caminho para dentro da Inn.
+## A reunião com Kassius
+- Graça leva-os a uma sala que parece uma antiga playroom, com bonecos e animais de madeira. Kassius estranha a ausência de Pip e diz que ele se juntará em breve. Pip entra puxado pela orelha pelo pai, a levar um raspanete por estar ali sem avisar os pais.
+- Kassius, que convocou a reunião através da mensagem espectral, fala da família L'Orona, das propriedades mágicas do signet e do motivo do ataque. Diz que todas as Squads reunidas apenas um dia antes têm a mesma missão principal, proteger Cydonia, mas objetivos pessoais diferentes: crescimento pessoal, exploração, vingança.
+- Pede à Squad K, com a missão de proteger as Woodlands (terra conhecida dos elfos), o máximo cuidado. As coisas vão ficar mais complicadas e o grupo terá de ser o mais unido possível, uma ênfase dada após as queixas de Pip sobre Ahcor.
+## Fogo no Apple'Inn
+- À saída da sala, Pip avisa que vai abandonar o grupo por causa do que aconteceu há umas horas e sobe para os quartos. Cara, Gael, Zeran e Marluin tratam dos seus quartos. Ahcor tenta convencer Lino a ficar com a party; não gosta da resposta e dispara um Fire Bolt ao álcool das prateleiras da cozinha, espalhando depois o fogo com Elementalism.
+- Os clientes tentam apagar o fogo e imobilizar Ahcor. Zeran pede a Graça que os acalme, o que resulta por breves instantes, até Marluin, ainda a descer as escadas, prometer uma quantia falsa a um dos clientes.
+- O fogo é apagado. Graça, extremamente chateada, manda todos para os quartos.
+- De manhã, alguns tentam sair pela janela para não pagar, sem sucesso. Graça devolve o dinheiro da estadia, pede que nunca mais ponham lá os pés e avisa que vai comunicar o sucedido aos Knights of Cydonia.
+- À saída, uma voz feminina, familiar a Gael e Marluin, provoca-os. Está acompanhada pelo lobo da noite anterior e por uma mulher mais velha. Decidem ignorá-las.
+## Grimlocks
+- O grupo divide-se para fazer preparações e acaba no mercado, onde faz stock-up. Ouvem gritos da entrada de Brinda. Ahcor, que tinha ido ao estábulo, é a primeira a ver um par de mãos necróticas a correr para a Inn. O resto do grupo junta-se à entrada e vê, ao longe, Grimlocks a aproximarem-se lentamente.
+- Depois de uma árdua luta, com a ajuda de Pip, quando tudo parecia terminado cai do céu uma criatura sinistra que ataca os presentes. A mulher e o lobo ajudam a Squad e a criatura, depois de algumas quase mortes na party, abandona o combate antes de ser derrotada.
+- A mulher mais velha suspira e diz à Squad: "Nenhum de nós está preparado para o que aí vem."
+- Teaser: toda a party sente uma energia sobrenatural, mas confortante, a entrar nela. A velha sorri: "Deixem-me contar-vos o que se avizinha..."
+## Decisões e consequências
+- A Squad K fica proibida de voltar ao Apple'Inn; Graça vai avisar os Knights of Cydonia.
+- Pip ameaça deixar o grupo por causa de Ahcor.
+
+=== Sessão 1 · Terrafel e a emboscada | 2026-03-14
+## A convocatória
+- Os aventureiros são convocados a Terrafel, capital de Goodgrounds, o maior reino de Cydonia, onde está a sede dos Knights of Cydonia. A reunião passa-se no Coliseu da cidade.
+- Os atuais Mighty Six, o topo da hierarquia dos Knights, foram enviados a Orthros para descobrir o que alimenta os ataques negros e obscuros que chegam aos outros continentes e como pará-los de vez. Cydonia ficou desamparada, e daí a convocatória em massa.
+- Kassius Lay entrega a cada grupo a sua missão num papel mágico. A Squad K, onde se conheceram os seis personagens, fica encarregada de combater os ataques em Woodgleam, capital das Woodlands. Kassius aponta Pip como líder, por já ser dos Knights e ter experiência de terreno.
+## O almoço, a noite e o nobre arruinado
+- Depois das apresentações, Pip sugere um almoço de team building num local que conhece. À saída do Coliseu, um membro de outra Squad, com guardas e nobres de roupas velhas e rotas, aborda Marluin. O mais nobre ameaça atacá-lo por ter arruinado a sua família e a ter levado à miséria. Afastam-se com a promessa de um novo encontro.
+- Pip leva o grupo a um almoço forte e alcoólico no The Big Bell, um dos maiores inns de Terrafel, de Lady Laurie, que já o conhece e os acompanha até ao fim do dia. Alguns ficam a dormir lá, outros descansam noutros sítios.
+- Dada a falta de segurança do Big Bell, Laurie convida Zeran a ficar, desde que vigie o inn em horas específicas, tarefa que normalmente é dela. A meio da noite, o nobre bate à porta aos gritos à procura de Marluin. Zeran finge-se desentendido e manda-o para The 5 Pussies, um antigo inn já encerrado. Pede a Gael que vigie o inn e vai avisar Marluin.
+- Marluin estava no The Small Bell, em atividades noturnas, quando Lady Linda, dona do inn, o interrompe para dizer que um colega o procura.
+- Entretanto, Ahcor acorda e vai à procura de Cara, que preferiu dormir numa tenda nos arredores de Terrafel, junto dos campos de cultivo. Gael deixa-a sair sem grande preocupação. Pip junta-se a Gael e o nobre volta, furioso por ter sido enganado e a jurar matá-los. Pip acalma-o pelo postigo e ele afasta-se, determinado a encontrar Marluin.
+- Os guardas impedem Ahcor de sair da cidade. A história de que perdeu os pais não resulta e é escoltada até à inn mais próxima, onde é entregue a Lady Linda e encontra Zeran e Marluin.
+- O grupo junta-se, passa pelos guardas e, graças à magia de Ahcor, encontra Cara, que já tinha meditado e estava confusa. Voltam à cidade e todos, exceto Marluin, dormem no The Big Bell.
+## A emboscada
+- De manhã, saem pelos portões de Terrafel em direção às Woodlands, com marmitas de Lady Laurie.
+- Após umas horas de caminhada pelos prados de Goodgrounds, a fuga de vários coelhos alerta-os. O imp voador de Marluin deteta uma figura familiar a vir pelo outro lado da colina e é morto. É uma emboscada dos nobres arruinados, três nobres e quatro guardas, focada em Marluin.
+- A Squad K vence, mas ferida, num encontro sangrento para alguns dos membros.
+## Decisões e consequências
+- Marluin ganha um inimigo declarado, a Família L'Orona, e perde o seu imp.
+- Pip é nomeado líder da Squad K.
