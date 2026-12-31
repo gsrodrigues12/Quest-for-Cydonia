@@ -2,64 +2,6 @@
 # Cada sessão começa com uma linha === e a data (AAAA-MM-DD). Cada secção começa com ## e cada ponto com -.
 # Para uma sessão nova, cola um bloco novo no topo, por cima da sessão mais recente.
 
-=== Sessão 10 · Kirinela | 2026-12-13
-## Depois da emboscada
-- A sessão recomeça logo após o combate contra as estranhas criaturas que emboscaram os Marluins. A carroça ficou destruída. Ao inspecionarem o corpo de Olira Lai, o grupo descobre que ali só está um corpo feito de palha, como um espantalho.
-- Pelo caminho de onde vieram, há um rasto de sangue que desaparece para dentro da floresta.
-- Zeran, que segurava o braço da menina, começa a falar com ela. Chama-se Elara, é uma criança que vive na floresta e pede ajuda para curar um amigo, Tommy, que ficou ferido ao tentarem caçar javalis.
-- Quando lhe perguntam porque vive na floresta, Elara desabafa: está exilada de Kirinela, a sua terra natal, onde uma tirana chamada Roxana Thorn controla os adultos da vila.
-- A Squad simpatiza com a menina e divide-se em dois grupos: Marluin e Ahcor seguem o rasto de sangue de Olira Lai; Cara, Zeran, Diessa e Gael seguem Elara até à cave onde ela e Tommy vivem.
-## O rasto de sangue
-- Marluin e Ahcor percebem cedo que o rasto é apenas uma ilusão, mas seguem-no até entrarem na floresta. Como nada acontece, decidem fingir que vão descansar no meio da vegetação.
-- Poucos minutos depois, reparam que no topo das árvores estão duas das criaturas que os atacaram, cada uma com duas grandes pedras nas mãos, prontas a largá-las.
-- Ahcor trepa a uma árvore, invisível, e ataca um dos Moss Lurkers (o nome pelo qual são conhecidas aquelas criaturas). Instala-se o caos: Marluin é atingido pelos dois pedregulhos e fica inconsciente. Ahcor desce, estabiliza o amigo, mas é atingida por um violento ataque da criatura e também fica inconsciente.
-- Marluin recupera os sentidos, pega em Ahcor e foge a correr, em direção ao caminho que o resto da Squad seguiu.
-## A cave das crianças
-- Os restantes entram na Mossy Woods com Elara. A vegetação cresce tanto que os membros mais pequenos ficam só com a cabeça de fora, e Elara vai cortando o caminho com uma dagger.
-- Pelo caminho, Elara explica que naquela floresta vivem pequenas criaturas, os Mosslings, que tentaram “assaltar” o grupo por serem novos ali. Os Moss Lurkers e os Moss Golems são os protetores da floresta e atacam quem “ataca” os Mosslings.
-- Depois de uma boa caminhada, sempre atentos, chegam à entrada da cave, completamente camuflada, como se fosse uma parte banal do bosque.
-- Antes de abrir a entrada, o grupo deteta duas pessoas por perto, que se revelam a pedido de Elara: Gitwick (um halfling) e Nib (um gnome). Elara pede desculpa por ter ocultado esta informação e revela que são cinco as crianças que vivem na cave, todas exiladas de Kirinela.
-- Elara puxa um mecanismo escondido atrás de uma vasta folhagem: uma cobertura de folhas sobre largas placas de madeira vai-se enrolando à medida que uma liana é puxada, e revela a entrada.
-- O grupo entra, liderado por Elara e Nib, enquanto Gitwick, atento, segue na retaguarda com a sua Blowgun pronta a disparar.
-- A cave é pequena mas acolhedora, iluminada pelo brilho de um musgo mágico e por velas quase a acabar. Numa zona mais ampla, há camas dispostas como pequenos beliches, feitas com materiais da natureza, com mantas e roupas muito sujas.
-- Numa das camas está Tommy, uma criança humana, com a perna fora da manta, envolta num pedaço de tecido ensanguentado. Ao lado dele está Marigold, também humana, ligeiramente mais cuidada do que os outros, de cabelos dourados e encaracolados, a tomar conta dele. Surpreendida pelo grupo, desata a chorar e é confortada por Elara.
-- Diessa avança depressa e começa a curar Tommy com os seus poderes.
-- O resto do grupo conversa com as crianças e percebe que estão a ser atormentadas por algo que não sabem combater.
-## Roxana Thorn e Björn
-- Elara conta que Kirinela é controlada por Roxana Thorn e pelo seu namorado, Björn.
-- Roxana é filha de Hibiscus, o professor e cientista da vila, que foi feito refém da própria filha e está preso na prisão de Kirinela. Roxana usa um poder que as crianças não compreendem, que deixa todos os adultos sob um efeito mágico e apaixonados por ela.
-- As crianças pedem ajuda aos Marluins para reconquistar Kirinela, começando por resgatar Hibiscus, que saberá como parar a própria filha.
-- Entretanto, Marluin, que traz nos braços uma Ahcor enfraquecida mas estabilizada, encontra Gael e Elara na floresta, que tinham saído à procura dos dois. Voltam todos juntos para a cave.
-## A noite
-- Depois de algumas conversas, de uma troca de interações entre Marluin e Gitwick (que baixa a sua guarda) e de um pequeno banho, o grupo descansa em segurança dentro da cave.
-- Durante o descanso, Cara Zaine sente uma presença associada ao que carrega na testa: duas almas a uma distância relativamente próxima, com a mesma energia quente e reconfortante que sente desde que pôs o objeto na cabeça.
-- Sem se aperceberem, já é de manhã. Elara abre ligeiramente a porta da cave e começa a acordar quem ainda descansava.
-## O plano de resgate
-- Elara mostra um mapa desenhado pelas crianças de Kirinela e explica a rotina diária dos habitantes, incluindo Roxana e Björn.
-- Para resgatar Hibiscus, é preciso criar uma distração numa das entradas da cidade, para ocupar Björn, enquanto o resto do grupo segue por um caminho subterrâneo até um armazém do ferreiro da cidade (o pai de Tommy). Dali têm de ir a pé, em stealth, até à Igreja Comunitária, em cujas caves fica a prisão.
-- O grupo divide-se: Gael e Ahcor, montados um em cima do outro, assumem uma persona (“Gahcor”) para distrair Björn nos portões principais, com Elara, fingindo que a capturaram; Cara Zaine, Zeran, Marluin e Diessa seguem Gitwick e Marigold pela passagem subterrânea; Nib e Tommy ficam no esconderijo da floresta.
-## Kirinela
-- Gahcor e Elara esperam perto da entrada da vila o tempo necessário para o grupo de resgate se posicionar.
-- O grupo de resgate entra num túnel que percorre parte da vila e termina em umas escadas de ferro, ligadas a um alçapão do armazém. Tommy tinha comentado que o pai nunca descobriu o alçapão, mas avisou que têm de ter cuidado à saída, porque ele pode aparecer a qualquer momento.
-- Saem todos com sucesso e avistam, por uma janela, um Elf Drow com uma lyre apoiada no braço direito, que toca alegremente pela vila. As pessoas, todas adultas, parecem felizes, animadas e extremamente encantadas com ele. Marigold e Gitwick comentam: “Aquele é o Björn.”
-- Marluin, com o seu familiar a explorar a cidade, vê um grupo de crianças a seguir uma figura bonita, com livros nos braços, em direção à escola. Pela descrição das crianças, deve ser Roxana.
-- Nos portões, Gahcor e Elara são interpelados por um guarda. Pouco depois, e com direito a um discurso sassy de Ahcor, Björn junta-se a eles e apresenta-se como chefe da cidade.
-- Björn começa a incomodar-se com a atitude de Gahcor e ameaça Elara, torturando-a sempre que Gahcor não lhe obedece, mostrando uma natureza fria.
-- Aproveitando a distração, o grupo de resgate avança sem ser detetado até à Igreja. Um grupo de velhinhas sentadas lá dentro vê-os, mas não lhes dá grande atenção.
-- Descem ao piso da prisão: apenas um comprido corredor que termina num grande portão de madeira.
-## A prisão
-- O portão está protegido por magia. Ao lado, há um órgão com os tubos pousados sobre as teclas e o respetivo fole, e uma placa pregada na parede com uma música.
-- O grupo demora a conseguir tocar o órgão e acaba por chamar a atenção das pessoas que estavam no piso principal da Igreja, o que cria burburinho entre elas.
-- Quando decifram a música, as portas abrem-se e deparam-se com uma cela extremamente limpa e cuidada. À esquerda, uma cama encostada à parede, com uma pequena mesa de cabeceira e uma fotografia em cima. À direita, uma sanita e uma pequena zona de banho. Em frente, uma larga mesa carregada de papéis e uma cadeira, onde está sentada uma figura curvada, de cabelos grisalhos, a escrever.
-- Uma voz masculina dirige-se ao grupo: “Tão cedo, e hoje custou a abrir.” Dá um riso. “É o que dá fazeres as pobres crianças tocarem o fole.”
-- Será esta a figura que procuram resgatar? Fim da sessão.
-## Decisões e consequências
-- A Squad decide ajudar as crianças exiladas de Kirinela e resgatar Hibiscus, o único que saberá como parar Roxana Thorn.
-- A carroça está destruída e o corpo de Olira Lai era afinal feito de palha: o paradeiro dela fica por esclarecer.
-- Marluin e Ahcor foram feridos pelos Moss Lurkers, que protegem os Mosslings da Mossy Woods.
-- Roxana Thorn e Björn controlam os adultos de Kirinela, que estão sob um efeito mágico e apaixonados por Roxana.
-- Cara sentiu duas almas por perto, com a mesma energia do que carrega na testa.
-
 === Sessão 9 · A caminho de Kirinela | 2026-11-22
 ## Despedidas em Equalus
 - Após um confronto com Romulus III P'Cydonia, tio de Marluin, este entrega-lhe um convite para ele e o grupo assistirem à sua coroação como chefe da família e representante das Foul Shores. Retira-se com os filhos, Roku e Nyxara.
@@ -113,8 +55,53 @@
 - Diessa junta-se à Squad K em lugar de Pip.
 - A missão passa por Anora, para procurar os desaparecidos antes de seguir para as Woodlands.
 
-=== Sessões 6 e 7 · A escrever à mão | 2026-08-22, 2026-09-19
-- O DM está a escrever estas duas sessões à mão, porque foram resumidas num quiz. Pelos resumos seguintes sabe-se que, nelas, a Squad chegou a Equalus e às Dwarven Mines, onde Pip foi levado por um Mindflayer, e que Cara Zaine já tinha visitado antes o plano onde uma figura lhe oferece poder.
+=== Sessão 7 · O chamamento do colar | 2026-09-19
+## O Spectator
+- A sessão é quase toda combate contra o Spectator que nasceu do banjo de Pip. Os Marluins estão cansados e sem Pip, mas contam com uma ajuda inesperada: Bolin aparece a meio da luta e junta-se a eles.
+## O chamamento
+- Durante o combate, Cara Zaine sente o chamamento do colar de Björk, que ficara caído depois da batalha. Aceita o chamamento, mas hesita quando o começa a pôr à volta da cabeça. Contra a sua incerteza, o colar une-se a ela e forma uma espécie de circlet.
+- Assim que a assimilação acontece, Cara é projetada para outro plane. Quem está à volta vê o corpo dela desaparecer em chamas, que se mantêm acesas enquanto ela está lá.
+- No outro plane, encontra uma figura élfica sentada numa cadeira, que não reconhece. A figura comenta o potencial, a força e a determinação de Cara, mas diz que ela pode tornar-se algo mais forte e mais potente.
+- Sem grande esforço, Cara aceita esse poder num abraço da figura. Esta diz-lhe que, a partir dali, estarão sempre ligadas até que a morte as separe, e empurra-a de volta para o seu plane.
+- Depois deste power-up, a Squad derrota o Spectator e limpa a mina dos seus males, mas perde um companheiro de viagem: Pip, levado pelo Mindflayer.
+## Decisões e consequências
+- Cara Zaine funde-se com o colar de Björk, que passa a ser um circlet na sua cabeça, e fica ligada à figura élfica do outro plane até que a morte as separe.
+- A mina de Equalus fica livre do seu mal, mas a Squad perde Pip.
+- Bolin ajuda os Marluins no combate final.
+
+=== Sessão 6 · Equalus e as minas de Torgga | 2026-08-22
+## Da Wild Grove a Equalus
+- O grupo sai da Wild Grove, no topo de uma das Twin Peaks, e desce devagar a montanha, ainda enfraquecido pelo combate com o Green Conclave. No sopé encontram um grande planalto, limitado de um dos lados pelo Canach River. Os Marluins e a Eclipse chegam a acordo e acampam ali, para retomarem o caminho para Equalus de manhã.
+- Durante a noite, Cara Zaine vê um corvo voar até à tenda de N'Adia e Helga com uma mensagem. N'Adia abre a tenda, fica com o recado e manda o corvo embora.
+- De manhã, N'Adia pede a um membro da Eclipse que se transforme num War Horse e leve, o mais depressa possível, outros dois membros e o corpo do falecido Binkey até ao ponto de encontro em Equalus. Os restantes (N'Adia, Helga, Atom, as trigémeas e os Marluins), por sugestão da chefe da Squad, vão a pé até um criador de cavalos da zona, na esperança de chegarem à cidade ao fim do dia.
+- Depois de quase uma hora de caminhada, chegam a uma bela casa de campo com enormes estábulos, onde vivem Gene e Donna, criadores de cavalos que abastecem Equalus. Após várias tentativas de negociação, o grupo consegue um cavalo para duas pessoas e avança mais depressa rumo à cidade dos Dwarfs.
+- Ao pôr do sol, avistam a estrada principal para Equalus. Perto dali fica o portal para o quartel-general da Eclipse, e N'Adia dá aos Marluins uma última oportunidade de se juntarem a eles. A Squad recusa e começam as despedidas.
+- Atom entrega a Ahcor um lencinho de bolso com o deus Bahamut bordado, que caiu do bolso do pai de Ahcor no "dia da tragédia". Guardou-o sempre consigo para o dar à pequena Wizard quando voltassem a encontrar-se, e lembra-lhe que a família a espera em casa, apesar de tudo o que aconteceu.
+- Sweena, que nos últimos dias criou uma pequena amizade com Cara, dá-lhe como recordação um anel com uma safira e pede-lhe que a visite quando as coisas acalmarem.
+## A chegada a Equalus
+- Seguindo a estrada, avistam a enorme cidade de Equalus, já quase de noite. Quatro guardas dwarfs recebem-nos: Gimmir interroga-os sobre os motivos da visita, enquanto Kramdur os revista.
+- Assim que se identificam como uma Squad dos Knights of Cydonia, os guardas celebram como se esperassem a sua chegada e deixam-nos entrar. Gimmir toca uma horn que ecoa pela cidade, e um pequeno dwarf corre até ao grupo: é Bolin, o seu guia.
+- Pelo caminho, Bolin explica o que há na cidade, onde fica cada coisa e como funcionam as ordens religiosas de Moradin. Depois de várias interações divertidas com o pequenote, chegam ao topo da cidade, à entrada do castelo.
+## A Rainha Torgga Rumnaheim
+- A Rainha de Equalus recebe-os num salão enorme e quase vazio, com uma lareira vistosa e uma mesa de ferro, prata e ouro, rodeada de cadeiras altas do mesmo revestimento. Sobre a mesa, folhas, mapas e planos que ela estuda com um guarda.
+- Recebe bem os Marluins, mas depressa percebem que esperava um grupo bem diferente: a Squad D.
+- Torgga explica a situação: há uns meses, um ataque estranho a uma das minas deixou os trabalhadores com uma personalidade estranha, "zombificada". Com o tempo, a situação agravou-se, e os grupos de guardas enviados para a resolver foram também atacados e zombificados.
+- Pediu ajuda aos Knights of Cydonia, e Kassius indicou que enviaria uma Squad. Torgga pede ajuda aos Marluins, com uma grande recompensa em GP. Aceitam, e Bolin leva-os à casa onde ficarão em Equalus, para cozinharem, descansarem e planearem os próximos passos.
+## Uma noite em Equalus
+- Antes de anoitecer, Bolin oferece uma tour pela cidade. A Squad aproveita para comprar coisas novas, divertir-se e explorar, como preparação para a aventura do dia seguinte.
+- Nas compras, Marluin cruza-se com os primos Roku e Nyxara P'Cydonia, que o provocam por ter abandonado a casa nas Foul Shores.
+- No fim do serão, entre bebidas e cantorias, passam por um quadro com notícias do continente. Três chamam a atenção do grupo: a de Zeran, "Universidade de Ilmroth sofre devastante ataque e dezenas de estudantes e docentes morrem. União de Allendil em grande alerta. Knights of Cydonia e o Wizard Council of Anora são chamados para intervir."; a de Gael, "Ajuda na reconstrução de Saffron Valley: procuram-se todos os tipos de trabalhadores. Pagos à semana."; e a de Ahcor, "Notícias de Orthros assombram Cydonia: Aelita Aniram desaparecida e separada dos restantes Mighty Six."
+## Dentro da mina
+- De manhã, Bolin espera-os à porta com a Rainha e os guardas, que os escoltam até às minas. Já lá em baixo, Torgga faz um briefing do que podem encontrar e pede-lhes todo o cuidado, aconselhando-os a assumir que todos lá dentro são inimigos. Bolin, receoso, acompanha o grupo como ajudante.
+- Mal os Marluins atravessam os portões, Torgga e os guardas fecham-nos à pressa, deixando-os lá dentro. São logo recebidos com hostilidade por dwarfs mineiros, guardas e lutadores, e também por velhos conhecidos, como Grimlocks e pequenos cérebros andantes.
+- Seguem-se lutas intensas, que chegam a separar o grupo, até voltarem a reunir-se à entrada da última sala. Lá, uma estranha criatura está virada para um canto cheio de minério, nomeadamente mithril.
+- Pip, já pronto para atacar, começa a caminhar devagar na direção dela, e a criatura vira-se. Tem a pele roxa e viscosa, a cabeça de polvo, careca, com tentáculos a fazer de barba. A voz ecoa na cabeça de todos, apesar de não sair de boca nenhuma. Agradece ao grupo por lhe ter trazido Pip, que lhes andou a preparar uma surpresa. Zeran reconhece-o dos livros: é um Mindflayer.
+- Pip, sem reação, deixa cair o banjo, e o Mindflayer leva-o por um portal. Desaparecem os dois.
+- O banjo explode numa onda de energia, e dele surge uma enorme criatura, um Spectator. Sem Pip e já cansados, os Marluins começam um novo combate.
+## Decisões e consequências
+- A Squad K aceita ajudar Torgga a limpar a mina, em troca de uma grande recompensa em GP.
+- Atom entrega a Ahcor o lenço de Bahamut, e Sweena dá a Cara um anel com uma safira.
+- Pip é levado por um Mindflayer, e o seu banjo revela-se um Spectator.
 
 === Sessão 5 · Twin Peaks e a Wild Grove | 2026-08-01
 ## Depois de Björk
@@ -135,7 +122,7 @@
 - Todos se reencontram numa clareira maior, com entradas que parecem casas, lojas e locais de convívio, habitados por pixies, sprites, dryads, muitos insetos e pequenos animais. Quase ao centro, uma árvore gigante, com muitos ramos, onde estão pendurados, em jaulas de lianas, os que falharam nos trials: Ahcor, N'Adia, Helga e outros membros.
 - Cara, Sweena, Marluin, Zeran, Gael, Pip e Atom são recebidos por Mother Tree, um avatar da árvore, que os trata como filhos e os convida a descansar em pequenos quartos nas árvores. Todos os que falharam serão enviados, nas jaulas, para um piso inferior, onde se tornarão criaturas da Natureza, como as que ali se cruzaram.
 - A Squad tenta várias formas de libertar Ahcor e os outros, sem êxito, até que a pixie que Marluin recolheu abre a jaula de Ahcor e Swoona. Enfurecida, Mother Tree mata a pixie e faz o chão verdejante recolher, e todos caem no piso inferior.
-- Lá em baixo, numa clareira igualmente grande, com a enorme raiz da Mother Tree em destaque, surge o seu Green Conclave: um Green Knight, umas pixies, uma Dryad e um Sprite invisível. O grupo vence, sem a ajuda de Swoona, Sweena e Atom, que, quase no início, revelou estar transtornado com alguma coisa.
+- Lá em baixo, numa clareira igualmente grande, com a enorme raiz da Mother Tree em destaque, surge o seu Green Conclave: um Green Knight, umas pixies, uma Dryad e um Sprite invisível. O grupo vence, sem a ajuda de Swoona, Sweena e Atom, que, quase no início, revelou estar transtornada com alguma coisa.
 - Lianas puxam todos de volta ao piso superior, onde os prisioneiros são libertados e ameaçados pela árvore a nunca mais se aproximarem: os trials seriam ainda mais difíceis. Pixies acompanham-nos, de forma algo forçada, até à outra ponta da floresta, no topo de uma montanha, com um pequeno caminho até ao chão.
 - Cansados e sem grandes recursos de combate, montam as tendas ali para passar a noite.
 ## Decisões e consequências
